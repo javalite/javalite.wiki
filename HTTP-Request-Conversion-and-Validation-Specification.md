@@ -1,4 +1,4 @@
-# HTTP Request Conversion and Validation Specification
+
 
 This page is to specify a new feature of ActiveWeb  that will be responsible for: 
 
