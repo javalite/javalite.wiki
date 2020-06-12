@@ -36,7 +36,7 @@ and a new style controller action method:
 public void save(User user){..}
 ```
 
-Just because the action method requires an argument, the framework will perform a conversion of the request values  into the bean properties. 
+> Just because the action method requires an argument, the framework will perform a conversion of the request values  into the bean properties. 
 
 ## Property name rules 
 
