@@ -108,11 +108,12 @@ The validation process that will happen during the call will have two modes:
 * Pass-through - when the bean will validate and the request will be passed to a controller as in the example above
 * Auto-reply  - when the results of a validation are  responded back to a client without passing a request to a controller. 
 
-### Pass-through
+### Pass-through mode
 
- It is the same as an example above under "Conversion with validation"
+ It is the same as an example above under [Validation messages](https://github.com/javalite/javalite/wiki/Request-conversion-and-validation-specification#validation-messages)
 
-### Example Auto-reply
+
+### Auto-reply mode
 
 ```java
 @AutoReply(400)
