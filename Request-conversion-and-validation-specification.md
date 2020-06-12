@@ -90,11 +90,13 @@ The request bean will inherit from a class `Validation` (to be defined), so it w
 ```java
 @POST
 public void index(User user){
-    if( ! user.errors().empty() ){
-      respond(user.errors().toJSON()).contentType("application/json").responseCode(400);
-    }else{
+    if(user.errors().empty() ){
       // happy path
       // use the User object, or have access to params() methods  if you wish, or read and stream input if you like 
+    }else{
+       view("errors", user.errors());
+       // or you can use flash() method to pass errors to one more request, up to you.
+      ///.... unhappy logic... 
     }
 } 
 ```
@@ -106,7 +108,7 @@ The validation process that will happen during the call will have two modes:
 * Pass-through - when the bean will validate and the request will be passed to a controller as in the example above
 * Auto-reply  - when the results of a validation are  responded back to a client without passing a request to a controller. 
 
-### Example Pass-through
+### Pass-through
 
  It is the same as an example above under "Conversion with validation"
 
