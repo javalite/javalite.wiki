@@ -1,8 +1,8 @@
 ## Release steps
 
-1. mvn release:clean
-2. mvn release:prepare (ls pwd)
-3. mvn release:perform
+1. `mvn release:clean`
+2. `mvn release:prepare` (ls pwd)
+3. `mvn release:perform`
 4. Follow steps to release:
 	Navigate to Staging repositories: https://oss.sonatype.org/index.html#stagingRepositories,
 	close and release artifacts (personal email / dev ls pwd)
@@ -40,7 +40,6 @@ Add release notes link to:
 10. Write a blog article
 
     Highlight major new features 
-    
     
 ## If you messed up the release
 
