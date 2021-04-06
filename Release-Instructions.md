@@ -47,9 +47,12 @@ Add release notes link to:
  
 1. Drop it from Sonatype.
 2. Delete tags/releases: [tags/releases](https://github.com/javalite/javalite/releases)
-    Example: 
-	git tag -d javalite-2.4-j8
-	git push origin :refs/tags/javalite-2.4-j8
+Example: 
+
+```
+git tag -d javalite-2.4-j8
+git push origin :refs/tags/javalite-2.4-j8
+```
 
 3. Perform:  `git fetch --tags` because your local repo still have old tags
 4. Erase release commits: 
@@ -57,7 +60,7 @@ Add release notes link to:
 5. Push to repo: 
        `git push origin [branch] -f` - this will erase history, BE CAREFUL!
        
-       Remember that the release notes now are based on issues, not  commits.
+> Remember that the release notes now are based on issues, not  commits.
         
 6. Start afresh
 
