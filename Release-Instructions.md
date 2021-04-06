@@ -1,7 +1,8 @@
 ## Release steps
 
 1. `mvn release:clean`
-2. `mvn release:prepare` (ls pwd)
+2. `mvn release:prepare` <-DignoreSnapshots> (ls pwd)
+> Note:  in case  you have dependent snapshots  and insist on release, use `ignoreSnapshots` flag  per above 
 3. `mvn release:perform`
 4. Follow steps to release:
 	Navigate to Staging repositories: https://oss.sonatype.org/index.html#stagingRepositories,
