@@ -11,6 +11,8 @@ This page is to provide guidance for Websockets support specification for JavaLi
 5. There needs to be a first-class testing framework with the following features: 
     * Ability to send a single message, get a response, and validate its value 
     * Ability to maintain a conversation with an endpoint and validate values coming out 
+6. The system needs to match HTTP routes to corresponding websocket endpoints using a new Programming API in the RouteConfig class 
+
 
 
 
