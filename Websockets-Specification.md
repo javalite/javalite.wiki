@@ -13,9 +13,4 @@ This page is to provide guidance for Websockets support specification for JavaLi
     * Ability to maintain a conversation with an endpoint and validate values coming out 
 6. The system needs to match HTTP routes to corresponding websocket endpoints using a new Programming API in the RouteConfig class 
 7. The system needs to be able to authenticate incoming connections to prevent hacking. In other words, developers need to be able to detect enough information from the connection in order to establish a session or user identity. See this stimulating discussion: https://stackoverflow.com/questions/17936440/accessing-httpsession-from-httpservletrequest-in-a-web-socket-serverendpoint/17994303#17994303. Looks like there is no good reliable solution for authentication outside crafting a protocol directly in sockets. 
-
-
-
-
-
-
+8. Implement the ability to map requests to Java objects like controllers
