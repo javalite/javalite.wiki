@@ -7,7 +7,7 @@
 4. Follow steps to release:
 	Navigate to Staging repositories: https://oss.sonatype.org/index.html#stagingRepositories,
 	close and release artifacts (personal email / dev ls pwd)
-5. Create an issue to release a new Gradle plugin: https://github.com/cschabl/activejdbc-gradle-plugin
+5. Create an issue to release a new Gradle plugin: https://github.com/cschabl/activejdbc-gradle-plugin (if needed)
 6. Search the project for previous snapshot version and switch to latest snapshot (test projects)
 7. Update and test all examples to the latest released version (create a new issue on Github)
 8. Create JavaDoc for released version and update new SNAPSHOT version by executing: 
