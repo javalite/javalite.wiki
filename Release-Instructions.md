@@ -1,9 +1,9 @@
 ## Release steps
 
 1. `mvn release:clean`
-2. `mvn release:prepare  -DskipTests -Darguments=-DskipTests  <-DignoreSnapshots>`  (ls pwd)
+2. `mvn release:prepare  -DskipTests -Darguments="-DskipTests"  <-DignoreSnapshots>`  (ls pwd)
 > Note:  in case  you have dependent snapshots  and insist on release, use `ignoreSnapshots` flag  per above 
-3. `mvn release:perform  -DskipTests -Darguments=-DskipTests `
+3. `mvn release:perform  -DskipTests -Darguments="-DskipTests" `
 4. Follow steps to release:
 	Navigate to Staging repositories: https://oss.sonatype.org/index.html#stagingRepositories,
 	close and release artifacts (personal email / dev ls pwd)
