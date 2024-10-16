@@ -21,15 +21,21 @@
 
 9. Generate release notes:
 
+```
     git tag -a javalite-2.4-j8 -m "release javalite-2.4-j8"
+```
 
 where `javalite-2.4-j8` is a tag for a new release     
 
+```
     git push origin --tags
+```
 
 Generate release notes (example):
 
+```
      groovy ./doc/groovy/ReleaseNotes.groovy javalite-2.6-j8 javalite-3.0
+```
 
 > Ensure that issues in the release are properly categorized by tags. If needed, make corrections and re-run the same command again...and again...and again...
 
