@@ -3,6 +3,7 @@
 1. `mvn release:clean`
 2. `mvn release:prepare  -DskipTests -Darguments="-DskipTests"  <-DignoreSnapshots>`  (ls pwd)
 > Note:  in case  you have dependent snapshots  and insist on release, use `ignoreSnapshots` flag  per above 
+> you might also add `-Pskip_integration_tests` to speed things up 
 3. `mvn release:perform  -DskipTests -Darguments="-DskipTests" `
    When prompted for a passphrase, enter a password value from the `~/.m2/settings.xml` file for sonatype-nexus-snapshots
 4. Follow steps to release:
